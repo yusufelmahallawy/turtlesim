@@ -1,0 +1,117 @@
+[0.119s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.119s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x701970359160>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7019704d9c40>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7019704d9c40>>, mixin_verb=('build',))
+[0.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.164s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/youssef/task_ws/src'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(task) by extensions ['ignore', 'ignore_ament_install']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(task) by extension 'ignore'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(task) by extension 'ignore_ament_install'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(task) by extensions ['colcon_pkg']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(task) by extension 'colcon_pkg'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(task) by extensions ['colcon_meta']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(task) by extension 'colcon_meta'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(task) by extensions ['ros']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(task) by extension 'ros'
+[0.196s] DEBUG:colcon.colcon_core.package_identification:Found ROS schema reference in package manifest in 'task'
+[0.196s] WARNING:colcon.colcon_core.package_identification:Failed to parse ROS package manifest in 'task': Error(s) in package 'task/package.xml':
+Invalid email "¨youssefelmahallawy11@gmail.com¨" for person "youssef"
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(task) by extensions ['cmake', 'python']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(task) by extension 'cmake'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(task) by extension 'python'
+[0.196s] DEBUG:colcon.colcon_core.package_identification:Python package in 'task' passes arguments to the setup() function which requires a different identification extension than 'python'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(task) by extensions ['python_setup_py']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(task) by extension 'python_setup_py'
+[0.434s] DEBUG:colcon.colcon_core.package_identification:Package 'task' with type 'python' and name 'task'
+[0.434s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.434s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.434s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.434s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.434s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.454s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.454s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.456s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/youssef/task_ws/install
+[0.456s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/youssef/training_ws/install
+[0.459s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 405 installed packages in /opt/ros/jazzy
+[0.461s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'task' build argument 'cmake_args' from command line to 'None'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'task' build argument 'cmake_target' from command line to 'None'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'task' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'task' build argument 'cmake_clean_cache' from command line to 'False'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'task' build argument 'cmake_clean_first' from command line to 'False'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'task' build argument 'cmake_force_configure' from command line to 'False'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'task' build argument 'ament_cmake_args' from command line to 'None'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'task' build argument 'catkin_cmake_args' from command line to 'None'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'task' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.522s] DEBUG:colcon.colcon_core.verb:Building package 'task' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/youssef/task_ws/src/build/task', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/youssef/task_ws/src/install/task', 'merge_install': False, 'path': '/home/youssef/task_ws/src/task', 'symlink_install': False, 'test_result_base': None}
+[0.523s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.523s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.524s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/youssef/task_ws/src/task'
+[0.526s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.526s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.526s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.278s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: egg_info, editable_wheel, rotate, dist_info, saveopts, upload, bdist_dumb, build_clib, symlink_data, build_scripts, setopt, clean, install, install_lib, install_scripts, alias, easy_install, build_py, install_egg_info, check, upload_docs, install_data, update_catalog, bdist, test, build, bdist_egg, bdist_rpm, build_ext, install_headers, develop, compile_catalog, register, extract_messages, init_catalog, sdist, bdist_wheel
+[1.281s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/youssef/task_ws/src/task': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/youssef/task_ws/src/build/task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/youssef/task_ws/src/install/task/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/task build --build-base /home/youssef/task_ws/src/build/task/build install --record /home/youssef/task_ws/src/build/task/install.log --install-scripts $base/lib/task --single-version-externally-managed install_data
+[1.702s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/youssef/task_ws/src/task' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/youssef/task_ws/src/build/task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/youssef/task_ws/src/install/task/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/task build --build-base /home/youssef/task_ws/src/build/task/build install --record /home/youssef/task_ws/src/build/task/install.log --install-scripts $base/lib/task --single-version-externally-managed install_data
+[1.704s] Level 1:colcon.colcon_core.environment:checking '/home/youssef/task_ws/src/install/task' for CMake module files
+[1.704s] Level 1:colcon.colcon_core.environment:checking '/home/youssef/task_ws/src/install/task' for CMake config files
+[1.705s] Level 1:colcon.colcon_core.environment:checking '/home/youssef/task_ws/src/install/task/lib'
+[1.705s] Level 1:colcon.colcon_core.environment:checking '/home/youssef/task_ws/src/install/task/bin'
+[1.705s] Level 1:colcon.colcon_core.environment:checking '/home/youssef/task_ws/src/install/task/lib/pkgconfig/task.pc'
+[1.705s] Level 1:colcon.colcon_core.environment:checking '/home/youssef/task_ws/src/install/task/lib/python3.12/site-packages'
+[1.705s] Level 1:colcon.colcon_core.shell:create_environment_hook('task', 'pythonpath')
+[1.705s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/youssef/task_ws/src/install/task/share/task/hook/pythonpath.ps1'
+[1.706s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/youssef/task_ws/src/install/task/share/task/hook/pythonpath.dsv'
+[1.706s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/youssef/task_ws/src/install/task/share/task/hook/pythonpath.sh'
+[1.706s] Level 1:colcon.colcon_core.environment:checking '/home/youssef/task_ws/src/install/task/bin'
+[1.707s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(task)
+[1.707s] INFO:colcon.colcon_core.shell:Creating package script '/home/youssef/task_ws/src/install/task/share/task/package.ps1'
+[1.707s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/youssef/task_ws/src/install/task/share/task/package.dsv'
+[1.708s] INFO:colcon.colcon_core.shell:Creating package script '/home/youssef/task_ws/src/install/task/share/task/package.sh'
+[1.708s] INFO:colcon.colcon_core.shell:Creating package script '/home/youssef/task_ws/src/install/task/share/task/package.bash'
+[1.708s] INFO:colcon.colcon_core.shell:Creating package script '/home/youssef/task_ws/src/install/task/share/task/package.zsh'
+[1.709s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/youssef/task_ws/src/install/task/share/colcon-core/packages/task)
+[1.709s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.709s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.709s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.709s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.714s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.714s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.714s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.735s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.735s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/youssef/task_ws/src/install/local_setup.ps1'
+[1.736s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/youssef/task_ws/src/install/_local_setup_util_ps1.py'
+[1.737s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/youssef/task_ws/src/install/setup.ps1'
+[1.737s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/youssef/task_ws/src/install/local_setup.sh'
+[1.738s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/youssef/task_ws/src/install/_local_setup_util_sh.py'
+[1.738s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/youssef/task_ws/src/install/setup.sh'
+[1.739s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/youssef/task_ws/src/install/local_setup.bash'
+[1.739s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/youssef/task_ws/src/install/setup.bash'
+[1.739s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/youssef/task_ws/src/install/local_setup.zsh'
+[1.740s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/youssef/task_ws/src/install/setup.zsh'

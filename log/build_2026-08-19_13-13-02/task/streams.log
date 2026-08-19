@@ -1,0 +1,21 @@
+[0.788s] Invoking command in '/home/youssef/task_ws/src/task': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/youssef/task_ws/build/task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/youssef/task_ws/install/task/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/task build --build-base /home/youssef/task_ws/build/task/build install --record /home/youssef/task_ws/build/task/install.log --install-scripts $base/lib/task --single-version-externally-managed install_data
+[0.995s] running egg_info
+[1.012s] writing ../../build/task/task.egg-info/PKG-INFO
+[1.013s] writing dependency_links to ../../build/task/task.egg-info/dependency_links.txt
+[1.013s] writing entry points to ../../build/task/task.egg-info/entry_points.txt
+[1.013s] writing requirements to ../../build/task/task.egg-info/requires.txt
+[1.013s] writing top-level names to ../../build/task/task.egg-info/top_level.txt
+[1.046s] reading manifest file '../../build/task/task.egg-info/SOURCES.txt'
+[1.047s] writing manifest file '../../build/task/task.egg-info/SOURCES.txt'
+[1.047s] running build
+[1.047s] running build_py
+[1.047s] running install
+[1.051s] running install_lib
+[1.068s] running install_data
+[1.068s] running install_egg_info
+[1.085s] removing '/home/youssef/task_ws/install/task/lib/python3.12/site-packages/task-0.0.0-py3.12.egg-info' (and everything under it)
+[1.085s] Copying ../../build/task/task.egg-info to /home/youssef/task_ws/install/task/lib/python3.12/site-packages/task-0.0.0-py3.12.egg-info
+[1.085s] running install_scripts
+[1.194s] Installing task_node script to /home/youssef/task_ws/install/task/lib/task
+[1.194s] writing list of installed files to '/home/youssef/task_ws/build/task/install.log'
+[1.217s] Invoked command in '/home/youssef/task_ws/src/task' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/youssef/task_ws/build/task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/youssef/task_ws/install/task/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/task build --build-base /home/youssef/task_ws/build/task/build install --record /home/youssef/task_ws/build/task/install.log --install-scripts $base/lib/task --single-version-externally-managed install_data
